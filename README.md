@@ -6,10 +6,10 @@ Desarrollamos aplicaciones web rápidas, privadas y listas para trabajar sin con
 
 ## Aplicaciones publicadas
 
-### [Mastro PDF](https://pdf.mastrodevlabs.com/) — Lector y editor de PDF online
-Lector de PDF gratis e ilimitado y editor completo con procesamiento **100 % local en tu dispositivo** (tus documentos no se suben a servidores externos):
+### [Mastro PDF](https://pdf.mastrodevlabs.com/) — Lector y editor de PDF online y sin conexión
+Suite completa de lectura, edición y conversión de PDF con procesamiento **100 % local en tu dispositivo** (tus documentos no se suben a servidores externos):
 
-- **Abrir y leer gratis e ilimitado:** múltiples pestañas, zoom, búsqueda instantánea, modo lectura nocturna, miniaturas e índice.
+- **Lector de PDF profesional:** múltiples pestañas, zoom, búsqueda instantánea, modo lectura nocturna, miniaturas e índice.
 - **Editar y anotar:** modifica texto conservando fuente, tamaño y color; resalta, subraya, tacha, añade notas, dibujos y sellos.
 - **[Unir, dividir y organizar páginas PDF](https://pdf.mastrodevlabs.com/unir-dividir-pdf.html):** combina archivos, extrae rangos, reordena miniaturas o inserta páginas.
 - **[Firmar PDF y e.firma SAT](https://pdf.mastrodevlabs.com/firmar-pdf-online.html):** firma manuscrita o firma electrónica con certificado `.pfx`/`.p12` y e.firma del SAT (`.cer` y `.key`).
